@@ -1,0 +1,72 @@
+{
+  "options": {
+    "couple_target_mps": 0.90,
+    "couple_min_mps": 0.55,
+    "couple_max_mps": 1.35,
+    "switch_margin_sec": 1.0,
+    "launch_interval_sec": 26.0,
+    "launch_gaps_sec": [49.0, 99.0, 4.0, 57.0, 32.0, 3.5, 49.0],
+    "resistance_factor": 1.0,
+    "step_m": 0.5,
+    "min_roll_speed_mps": 0.30,
+    "max_adjust_iter": 16
+  },
+  "cuts": [
+    {
+      "id": "C01",
+      "track_id": "D1",
+      "cars": [
+        { "type": "C70", "state": "loaded", "count": 6 }
+      ]
+    },
+    {
+      "id": "C02",
+      "track_id": "D2",
+      "cars": [
+        { "type": "C70", "state": "empty", "count": 12 }
+      ]
+    },
+    {
+      "id": "C03",
+      "track_id": "D3",
+      "cars": [
+        { "type": "P70", "state": "loaded", "count": 1 }
+      ]
+    },
+    {
+      "id": "C04",
+      "track_id": "D4",
+      "cars": [
+        { "type": "G70", "state": "loaded", "count": 8 }
+      ]
+    },
+    {
+      "id": "C05",
+      "track_id": "D5",
+      "cars": [
+        { "type": "C64", "state": "empty", "count": 4 }
+      ]
+    },
+    {
+      "id": "C06",
+      "track_id": "D6",
+      "cars": [
+        { "type": "C80", "state": "loaded", "count": 1 }
+      ]
+    },
+    {
+      "id": "C07",
+      "track_id": "D1",
+      "cars": [
+        { "type": "P70", "state": "empty", "count": 5 }
+      ]
+    },
+    {
+      "id": "C08",
+      "track_id": "D3",
+      "cars": [
+        { "type": "N17", "state": "loaded", "count": 3 }
+      ]
+    }
+  ]
+}
