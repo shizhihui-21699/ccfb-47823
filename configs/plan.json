@@ -1,0 +1,98 @@
+{
+  "name": "demo-dissolution-plan",
+  "env": {
+    "tempC": 5.0,
+    "windSpeedMps": 3.0,
+    "crestSpeedMps": 1.4
+  },
+  "cuts": [
+    {
+      "id": "C01",
+      "trackId": "T5",
+      "couplingM": 0,
+      "cars": [
+        { "type": "C70", "massT": 93.8, "cargo": "general" },
+        { "type": "C70", "massT": 93.8, "cargo": "general" },
+        { "type": "C70", "massT": 93.8, "cargo": "general" }
+      ]
+    },
+    {
+      "id": "C02",
+      "trackId": "T6",
+      "couplingM": 200,
+      "cars": [
+        { "type": "C70", "massT": 23.8, "cargo": "empty" }
+      ]
+    },
+    {
+      "id": "C03",
+      "trackId": "T5",
+      "couplingM": 0,
+      "cars": [
+        { "type": "P70", "massT": 97.5, "cargo": "fragile" }
+      ]
+    },
+    {
+      "id": "C04",
+      "trackId": "T7",
+      "couplingM": 350,
+      "cars": [
+        { "type": "C70", "massT": 93.8, "cargo": "general" }
+      ]
+    },
+    {
+      "id": "C05",
+      "trackId": "T5",
+      "couplingM": 0,
+      "cars": [
+        { "type": "C70", "massT": 23.8, "cargo": "empty" },
+        { "type": "C70", "massT": 23.8, "cargo": "empty" },
+        { "type": "C70", "massT": 23.8, "cargo": "empty" },
+        { "type": "C70", "massT": 23.8, "cargo": "empty" },
+        { "type": "C70", "massT": 23.8, "cargo": "empty" }
+      ]
+    },
+    {
+      "id": "C06",
+      "trackId": "T8",
+      "couplingM": 0,
+      "cars": [
+        { "type": "P70", "massT": 97.5, "cargo": "hazardous" }
+      ]
+    },
+    {
+      "id": "C07",
+      "trackId": "T6",
+      "couplingM": 0,
+      "cars": [
+        { "type": "C70", "massT": 93.8, "cargo": "general" },
+        { "type": "C70", "massT": 93.8, "cargo": "general" }
+      ]
+    },
+    {
+      "id": "C08",
+      "trackId": "T7",
+      "couplingM": 0,
+      "cars": [
+        { "type": "C70", "massT": 23.8, "cargo": "empty" }
+      ]
+    },
+    {
+      "id": "C09",
+      "trackId": "T8",
+      "couplingM": 0,
+      "cars": [
+        { "type": "C70", "massT": 60.0, "cargo": "general" }
+      ]
+    },
+    {
+      "id": "C10",
+      "trackId": "T5",
+      "couplingM": 0,
+      "cars": [
+        { "type": "P70", "massT": 27.5, "cargo": "empty" },
+        { "type": "P70", "massT": 27.5, "cargo": "empty" }
+      ]
+    }
+  ]
+}

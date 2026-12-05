@@ -1,0 +1,315 @@
+{
+  "name": "demo-hump-yard",
+  "params": {
+    "gravity": 9.81,
+    "rotFactor": 1.03,
+    "airCoef": 0.07,
+    "airAreaLongFactor": 0.1,
+    "switchResistDefaultNKiloN": 15.0,
+    "tempRefC": 10.0,
+    "tempCoefPerC": 0.006,
+    "headwayMarginSec": 1.0,
+    "defaultCrestSpeedMps": 1.4,
+    "switchEntrySpeedLimitMps": 6.0,
+    "couplingBandMinMps": 1.0,
+    "couplingBandMaxMps": 1.8,
+    "emptyLineResidualMps": 0.5,
+    "stallSpeedEpsMps": 0.3,
+    "simStepM": 0.5
+  },
+  "carSpecs": {
+    "C70": {
+      "type": "C70",
+      "emptyMassT": 23.8,
+      "loadCapT": 70.0,
+      "lengthM": 13.976,
+      "frontAreaM2": 9.0,
+      "resistEmpty": [
+        1.4,
+        0.04,
+        0.0009
+      ],
+      "resistFull": [
+        0.7,
+        0.02,
+        0.0005
+      ]
+    },
+    "P70": {
+      "type": "P70",
+      "emptyMassT": 27.5,
+      "loadCapT": 70.0,
+      "lengthM": 16.366,
+      "frontAreaM2": 10.5,
+      "resistEmpty": [
+        1.55,
+        0.045,
+        0.001
+      ],
+      "resistFull": [
+        0.78,
+        0.022,
+        0.0006
+      ]
+    }
+  },
+  "retarders": {
+    "R1": {
+      "id": "R1",
+      "fromM": 45,
+      "toM": 60,
+      "brakeMaxNKiloN": 100,
+      "vMinExitMps": 1.0
+    },
+    "R2": {
+      "id": "R2",
+      "fromM": 128,
+      "toM": 146,
+      "brakeMaxNKiloN": 130,
+      "vMinExitMps": 0.9
+    },
+    "R3": {
+      "id": "R3",
+      "fromM": 212,
+      "toM": 230,
+      "brakeMaxNKiloN": 130,
+      "vMinExitMps": 0.8
+    }
+  },
+  "switches": {
+    "SW1": {
+      "id": "SW1",
+      "atM": 80,
+      "lengthM": 10,
+      "resistNKiloN": 15,
+      "throwSec": 1.2
+    },
+    "SW2": {
+      "id": "SW2",
+      "atM": 160,
+      "lengthM": 10,
+      "resistNKiloN": 15,
+      "throwSec": 1.2
+    },
+    "SW3": {
+      "id": "SW3",
+      "atM": 195,
+      "lengthM": 10,
+      "resistNKiloN": 15,
+      "throwSec": 1.0
+    }
+  },
+  "tracks": {
+    "T5": {
+      "id": "T5",
+      "name": "5道",
+      "entryAtM": 240,
+      "defaultOccupiedM": 0
+    },
+    "T6": {
+      "id": "T6",
+      "name": "6道",
+      "entryAtM": 240,
+      "defaultOccupiedM": 200
+    },
+    "T7": {
+      "id": "T7",
+      "name": "7道",
+      "entryAtM": 240,
+      "defaultOccupiedM": 350
+    },
+    "T8": {
+      "id": "T8",
+      "name": "8道",
+      "entryAtM": 240,
+      "defaultOccupiedM": 0
+    }
+  },
+  "routes": {
+    "T5": {
+      "trackId": "T5",
+      "windCos": 1.0,
+      "usableLenM": 800,
+      "grades": [
+        {
+          "sM": 0,
+          "gradePermil": 35
+        },
+        {
+          "sM": 60,
+          "gradePermil": 18
+        },
+        {
+          "sM": 150,
+          "gradePermil": 9
+        },
+        {
+          "sM": 240,
+          "gradePermil": -0.6
+        },
+        {
+          "sM": 1040,
+          "gradePermil": -0.6
+        }
+      ],
+      "curves": [
+        {
+          "fromM": 85,
+          "toM": 115,
+          "radiusM": 250
+        }
+      ],
+      "switchIds": [
+        "SW1",
+        "SW2",
+        "SW3"
+      ],
+      "retarderIds": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    "T6": {
+      "trackId": "T6",
+      "windCos": 0.95,
+      "usableLenM": 800,
+      "grades": [
+        {
+          "sM": 0,
+          "gradePermil": 35
+        },
+        {
+          "sM": 60,
+          "gradePermil": 17
+        },
+        {
+          "sM": 150,
+          "gradePermil": 8.5
+        },
+        {
+          "sM": 240,
+          "gradePermil": -0.8
+        },
+        {
+          "sM": 1040,
+          "gradePermil": -0.8
+        }
+      ],
+      "curves": [
+        {
+          "fromM": 85,
+          "toM": 115,
+          "radiusM": 250
+        },
+        {
+          "fromM": 165,
+          "toM": 190,
+          "radiusM": 300
+        }
+      ],
+      "switchIds": [
+        "SW1",
+        "SW2",
+        "SW3"
+      ],
+      "retarderIds": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    "T7": {
+      "trackId": "T7",
+      "windCos": 0.9,
+      "usableLenM": 800,
+      "grades": [
+        {
+          "sM": 0,
+          "gradePermil": 35
+        },
+        {
+          "sM": 60,
+          "gradePermil": 16
+        },
+        {
+          "sM": 150,
+          "gradePermil": 8
+        },
+        {
+          "sM": 240,
+          "gradePermil": -1.0
+        },
+        {
+          "sM": 1040,
+          "gradePermil": -1.0
+        }
+      ],
+      "curves": [
+        {
+          "fromM": 85,
+          "toM": 115,
+          "radiusM": 250
+        },
+        {
+          "fromM": 165,
+          "toM": 190,
+          "radiusM": 200
+        }
+      ],
+      "switchIds": [
+        "SW1",
+        "SW2"
+      ],
+      "retarderIds": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    "T8": {
+      "trackId": "T8",
+      "windCos": 0.85,
+      "usableLenM": 800,
+      "grades": [
+        {
+          "sM": 0,
+          "gradePermil": 35
+        },
+        {
+          "sM": 60,
+          "gradePermil": 19
+        },
+        {
+          "sM": 150,
+          "gradePermil": 10
+        },
+        {
+          "sM": 240,
+          "gradePermil": -0.5
+        },
+        {
+          "sM": 1040,
+          "gradePermil": -0.5
+        }
+      ],
+      "curves": [
+        {
+          "fromM": 85,
+          "toM": 115,
+          "radiusM": 300
+        }
+      ],
+      "switchIds": [
+        "SW1",
+        "SW2",
+        "SW3"
+      ],
+      "retarderIds": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    }
+  }
+}
